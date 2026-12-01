@@ -1,16 +1,25 @@
-## Hi there 👋
+# Vito Moliterni
 
-<!--
-**vitomoliterni/vitomoliterni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Space Engineering · Earth Observation · Artificial Intelligence**
 
-Here are some ideas to get you started:
+I am an Earth Observation and AI Engineer with an MSc in Space Engineering from Politecnico di Milano. My work focuses on applying artificial intelligence to Earth observation, with a particular interest in synthetic aperture radar (SAR) and intelligent processing of satellite data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical interests
+
+- Earth observation and radar remote sensing
+- Machine learning and deep learning for satellite data
+- Intelligent space systems and onboard data processing
+- Emerging space technologies
+
+## Technical background
+
+| Area | Tools |
+| --- | --- |
+| Scientific computing | Python, NumPy, Pandas, MATLAB |
+| Machine learning | PyTorch, TensorFlow |
+| Geospatial processing | GDAL, Rasterio, GeoPandas, QGIS |
+
+## About this GitHub
+
+A personal space for independent technical experiments, open-source projects and learning in space engineering and artificial intelligence.
+
