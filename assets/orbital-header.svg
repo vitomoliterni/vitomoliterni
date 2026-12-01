@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Vito Moliterni — EO and AI Engineer</title><desc id="desc">Original orbital radar-inspired illustration with a stylized Earth and satellite ground track.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081222"/><stop offset="1" stop-color="#112b40"/></linearGradient>
+<radialGradient id="earth" cx=".35" cy=".25"><stop stop-color="#236174"/><stop offset="1" stop-color="#0b2338"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#90cbd5" stroke-opacity=".065"/></pattern>
+<clipPath id="globe"><circle cx="783" cy="150" r="103"/></clipPath>
+</defs>
+<rect width="1000" height="300" rx="18" fill="url(#bg)"/><rect width="1000" height="300" rx="18" fill="url(#grid)"/>
+<g fill="#9adce1" opacity=".7"><circle cx="650" cy="37" r="1.5"/><circle cx="950" cy="49" r="2"/><circle cx="907" cy="250" r="1.5"/><circle cx="618" cy="247" r="1"/><circle cx="860" cy="24" r="1"/><circle cx="971" cy="183" r="1"/></g>
+<g fill="none" stroke="#70d5dc" opacity=".34"><ellipse cx="783" cy="150" rx="165" ry="65" transform="rotate(-27 783 150)" stroke-dasharray="5 7"/><ellipse cx="783" cy="150" rx="137" ry="117" transform="rotate(32 783 150)" stroke-opacity=".5"/><circle cx="783" cy="150" r="116" stroke-dasharray="1 9"/></g>
+<circle cx="783" cy="150" r="103" fill="url(#earth)" stroke="#58b9c9" stroke-width="1.5"/>
+<g clip-path="url(#globe)" fill="none" stroke="#74c9d2" stroke-opacity=".25"><ellipse cx="783" cy="150" rx="45" ry="103"/><ellipse cx="783" cy="150" rx="80" ry="103"/><path d="M680 150H886M690 105Q783 135 876 105M690 195Q783 165 876 195M720 66Q783 95 846 66M720 234Q783 205 846 234"/><path d="M783 47V253"/></g>
+<g clip-path="url(#globe)" fill="#53b9b1" fill-opacity=".29" stroke="#72dcd4" stroke-opacity=".65"><path d="M716 69L744 59 764 78 756 93 773 110 751 122 742 145 723 135 717 116 696 106Z"/><path d="M749 153L774 161 788 185 776 205 761 227 748 197 737 177Z"/><path d="M795 75L824 64 846 80 873 86 887 113 857 129 835 118 816 134 805 121 790 111Z"/><path d="M807 140L838 145 849 169 830 203 814 188 802 165Z"/><path d="M855 203L875 189 888 213 871 228 846 223Z"/></g>
+<path d="M647 223Q783 167 920 76" fill="none" stroke="#8ce5e8" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M897 80L792 128 847 165Z" fill="#67e8f9" opacity=".12" stroke="#67e8f9"/>
+<g transform="translate(910 75) rotate(-30)"><rect x="-10" y="-8" width="20" height="16" rx="3" fill="#d2f3f5"/><rect x="-44" y="-7" width="29" height="14" fill="#277c9b" stroke="#9de9ed"/><rect x="15" y="-7" width="29" height="14" fill="#277c9b" stroke="#9de9ed"/><path d="M-34 -7V7M-24 -7V7M25 -7V7M35 -7V7" stroke="#9de9ed" stroke-opacity=".5"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="54" y="58" font-size="12" letter-spacing="3.1" fill="#83dce4">SPACE ENGINEERING / EO + AI</text><text x="50" y="126" font-size="54" font-weight="700" fill="#f3f8fc">Vito Moliterni</text><text x="54" y="165" font-size="21" fill="#c1d9e8">Earth Observation &amp; AI Engineer</text><path d="M54 190H134" stroke="#68d9e1" stroke-width="3"/><text x="54" y="222" font-size="15" fill="#8fb9cc">Radar remote sensing · Machine learning</text><text x="54" y="244" font-size="15" fill="#8fb9cc">Intelligent space systems</text></g>
+<g font-family="monospace" font-size="10" letter-spacing="1.5" fill="#83dce4"><text x="686" y="280">ORBITAL PERSPECTIVE / 01</text></g>
+</svg>
