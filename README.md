@@ -1,32 +1,22 @@
-# Vito Moliterni
+<img src="./assets/orbital-header.svg" width="100%" alt="Vito Moliterni — Earth Observation and AI Engineer. Orbital radar-inspired illustration." />
 
-**Space Engineering / Earth Observation / Artificial Intelligence**
+I work with satellite data, radar and machine learning as an Earth Observation & AI Engineer. I studied Space Engineering at Politecnico di Milano and carried out my master's thesis at the German Aerospace Center (DLR), exploring deep learning for interferometric SAR.
 
-I am an EO & AI Engineer with an MSc in Space Engineering from Politecnico di Milano. My work focuses on machine learning for satellite data, particularly synthetic aperture radar (SAR).
+My interests extend from extracting information from radar imagery to the role of intelligence in future space systems.
 
-I am interested in how intelligent processing can extend the capabilities of space systems, from ground-based Earth observation applications to onboard intelligence.
+### Areas of exploration
 
----
+| | |
+| :--- | :--- |
+| **01 / Earth Observation** | SAR, interferometry, remote sensing |
+| **02 / Artificial Intelligence** | Deep learning, satellite image analysis |
+| **03 / Intelligent Space Systems** | Onboard processing and emerging space technologies |
 
-### Technical focus
+### Technical toolkit
 
-- **Earth observation** — SAR and radar remote sensing
-- **Artificial intelligence** — machine learning, deep learning and satellite image analysis
-- **Intelligent space systems** — an area of ongoing interest, particularly onboard data processing
-
-### Tools & technologies
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-334155?style=flat-square)
-![GDAL](https://img.shields.io/badge/GDAL-5C7135?style=flat-square)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
-
-NumPy · Pandas · Rasterio · GeoPandas
+<code>Python</code> · <code>PyTorch</code> · <code>TensorFlow</code> · <code>MATLAB</code><br>
+<code>NumPy</code> · <code>Rasterio</code> · <code>GDAL</code> · <code>GeoPandas</code> · <code>QGIS</code>
 
 ---
 
-This profile is a space for independent technical exploration and personal projects.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/vitomoliterni/)
+**Find me elsewhere** &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/vitomoliterni/)
