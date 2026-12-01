@@ -6,26 +6,17 @@ This is my personal GitHub, a place for ideas, experiments and projects, in spac
 
 ### Interests
 
-<details>
-<summary><img src="./assets/atlas-01.svg" width="95%" alt="Earth observation — Remote sensing, radar and satellite data. Expand for details." /></summary>
+<p><img src="./assets/atlas-01.svg" width="100%" alt="Earth observation — Remote sensing, radar and satellite data." /></p>
 
 Satellite data, radar and the ways remote sensing can help us understand our planet.
 
-</details>
-
-<details>
-<summary><img src="./assets/atlas-02.svg" width="95%" alt="Artificial intelligence — Machine learning, data and intelligent applications. Expand for details." /></summary>
+<p><img src="./assets/atlas-02.svg" width="100%" alt="Artificial intelligence — Machine learning, data and intelligent applications." /></p>
 
 Machine learning, intelligent applications and the possibilities of AI across different domains.
 
-</details>
-
-<details>
-<summary><img src="./assets/atlas-03.svg" width="95%" alt="Space technology — Intelligent space systems and innovation. Expand for details." /></summary>
+<p><img src="./assets/atlas-03.svg" width="100%" alt="Space technology — Intelligent space systems and innovation." /></p>
 
 Onboard intelligence, emerging space technologies and the intersection of technology and entrepreneurship.
-
-</details>
 
 <p><a href="https://www.linkedin.com/in/vitomoliterni/"><img src="./assets/atlas-connect.svg" width="100%" alt="Connect on LinkedIn" /></a></p>
 
