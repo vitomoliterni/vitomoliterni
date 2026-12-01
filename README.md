@@ -1,42 +1,32 @@
-<p><img src="./assets/atlas-earth.svg" width="100%" alt="Vito Moliterni — A view from above. An animated Earth observation atlas with orbital motion and an illustrative radar acquisition." /></p>
+<p><img src="./assets/atlas-earth.svg" width="100%" alt="Vito Moliterni — Space, Earth and AI. Animated illustration of Earth and satellite observation." /></p>
 
-I'm an Earth Observation & AI Engineer with an MSc in Space Engineering from Politecnico di Milano. During my master's thesis at the German Aerospace Center (DLR), I explored deep learning for interferometric SAR.
+I'm a space engineer interested in Earth observation, artificial intelligence, space technology and innovation.
 
-My interests span the way we observe Earth from space, interpret satellite data and bring intelligence into future space systems.
+This is my personal GitHub, a place for ideas, experiments and projects, in space and beyond.
 
-## Explore the atlas
-
-Select a plate to open its field notes.
+### Interests
 
 <details>
-<summary><img src="./assets/atlas-01.svg" width="95%" alt="01 — Observing Earth. Radar remote sensing, SAR and interferometry. Expand for details." /></summary>
+<summary><img src="./assets/atlas-01.svg" width="95%" alt="Earth observation — Remote sensing, radar and satellite data. Expand for details." /></summary>
 
-**Earth observation and radar remote sensing**
-
-My background is in synthetic aperture radar (SAR), interferometric techniques and satellite data processing. My master's research explored forest canopy height estimation using multi-frequency airborne and spaceborne InSAR data.
+Satellite data, radar and the ways remote sensing can help us understand our planet.
 
 </details>
 
 <details>
-<summary><img src="./assets/atlas-02.svg" width="95%" alt="02 — Making sense of data. Machine learning, deep learning and geospatial analysis. Expand for details." /></summary>
+<summary><img src="./assets/atlas-02.svg" width="95%" alt="Artificial intelligence — Machine learning, data and intelligent applications. Expand for details." /></summary>
 
-**Artificial intelligence for Earth observation**
-
-I work on machine learning applied to satellite imagery, with interests in image formation, segmentation and geospatial analysis.
-
-Tools: Python, PyTorch, TensorFlow, NumPy, MATLAB, GDAL, Rasterio, GeoPandas and QGIS.
+Machine learning, intelligent applications and the possibilities of AI across different domains.
 
 </details>
 
 <details>
-<summary><img src="./assets/atlas-03.svg" width="95%" alt="03 — Beyond the ground. Intelligent space systems and onboard processing. Expand for details." /></summary>
+<summary><img src="./assets/atlas-03.svg" width="95%" alt="Space technology — Intelligent space systems and innovation. Expand for details." /></summary>
 
-**Intelligent space systems**
-
-A direction I am exploring: onboard data processing, intelligent payloads and the role of AI in future Earth observation missions.
+Onboard intelligence, emerging space technologies and the intersection of technology and entrepreneurship.
 
 </details>
 
 <p><a href="https://www.linkedin.com/in/vitomoliterni/"><img src="./assets/atlas-connect.svg" width="100%" alt="Connect on LinkedIn" /></a></p>
 
-<sub>Original vector artwork. Coastlines derived from Natural Earth (public domain); orbital, radar and processing animations are illustrative, not live mission data.</sub>
+<sub>Illustrative cartography and animations, not live mission data. Coastline artwork credit: Natural Earth.</sub>
